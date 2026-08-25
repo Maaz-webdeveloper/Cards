@@ -16,15 +16,17 @@ body {
   min-height: 100vh;
   width: 100%;
   padding: 30px;
-  display: flex;
+  /* CHANGE 1: Flexbox ki jagah CSS Grid use kiya */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 30px;
-  flex-wrap: wrap;
 }
 
 /* Single Consolidated Card Class */
 .card {
   height: 370px;
-  width: 310px;
+  /* CHANGE 2: Fixed 310px ki jagah 100% kiya taake column space fill ho */
+  width: 100%;
   background-color: #fff;
   border-radius: 24px;
   padding: 24px;
