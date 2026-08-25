@@ -112,16 +112,13 @@ const App = () => {
       location: "Karachi, Pakistan",
     },
   ];
-  console.log(jobOpenings);
 
   return (
     <div className="parent">
       {jobOpenings.map(function (elem, idx) {
-        console.log(idx);
         return (
           <div key={idx}>
             <Card
-              key={idx}
               company={elem.companyName}
               datePosted={elem.datePosted}
               post={elem.post}
@@ -129,6 +126,7 @@ const App = () => {
               tag2={elem.tag2}
               brandLogo={elem.brandLogo}
               pay={elem.pay}
+              location={elem.location}
             />
           </div>
         );

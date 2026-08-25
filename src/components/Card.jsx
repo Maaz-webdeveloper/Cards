@@ -2,7 +2,6 @@ import React from 'react'
 import { RiBookmarkLine } from "react-icons/ri";
   
 const Card = (props) => {
-  console.log(props.company);
   
   return (
   <div className="card">
@@ -31,7 +30,7 @@ const Card = (props) => {
         <div className="bottom">
           <div>
             <h3>{props.pay}</h3>
-            <p>RYK, Pakistan</p>
+            <p>{props.location}</p>
           </div>
           <button>Apply Now</button>
         </div>
